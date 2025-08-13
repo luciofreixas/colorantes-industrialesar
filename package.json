@@ -1,0 +1,10 @@
+{
+  "name": "colorantes-industriales",
+  "private": true,
+  "scripts": {
+    "start": "serve -p 3000 . & sleep 1 && open http://localhost:3000/productos.html"
+  },
+  "devDependencies": {
+    "serve": "^14.2.3"
+  }
+}

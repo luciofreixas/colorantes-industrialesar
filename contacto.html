@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Colorantes Industriales — Contacto</title>
+  <link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Colorantes <span>Industriales</span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="productos.html">Productos</a>
+      <a href="historia.html">Historia</a>
+      <a href="contacto.html" class="btn btn-primary active">Contacto</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <main class="container">
+    <header class="page-header">
+      <h1>Contacto</h1>
+      <p class="lead">Pedí una cotización, fichas técnicas o asesoramiento.</p>
+    </header>
+
+    <div class="grid contact-grid">
+      <form class="card form" onsubmit="handleSubmit(event)">
+        <label>Nombre y apellido
+          <input type="text" name="nombre" required />
+        </label>
+        <label>Empresa
+          <input type="text" name="empresa" />
+        </label>
+        <label>Email
+          <input type="email" name="email" required />
+        </label>
+        <label>Teléfono
+          <input type="tel" name="telefono" />
+        </label>
+        <label>Mensaje
+          <textarea name="mensaje" rows="5" placeholder="Contanos qué necesitás…"></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Enviar consulta</button>
+        <p class="form-hint">*Formulario estático. Integrá un servicio (p. ej., Formspree) o backend propio para recibir envíos.</p>
+      </form>
+
+      <aside class="card contact-card">
+        <h3>Datos</h3>
+        <p><strong>Ubicación:</strong> Buenos Aires, Argentina</p>
+        <p><strong>Email:</strong> <a href="mailto:info@colorantesindustriales.com">info@colorantesindustriales.com</a></p>
+        <p><strong>Horario:</strong> Lun–Vie, 9:00 a 18:00 (GMT-3)</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="copy">© <span id="year"></span> Colorantes Industriales</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
